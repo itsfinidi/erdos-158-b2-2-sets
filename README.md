@@ -2,7 +2,7 @@
 
 Partial theoretical and computational results on **Erdős Problem #158** (*infinite $B_2[2]$ sets and whether $\liminf_{N \to \infty} |A \cap \{1, \dots, N\}| / N^{1/2} = 0$*).
 
-> **Status:** Erdős Problem #158 itself remains **open**. This repository provides three unconditional self-contained elementary theorems (resolving #158 for all sparse-heavy-difference families and establishing an unconditional $\liminf$ ceiling below elementary finite $B_2[2]$ bounds), exhaustive canonical optimal-set certification for $k = 1 \dots 16$, and an independent exact verifier.
+> **Status:** Erdős Problem #158 itself remains **open** ([public review: PARTIAL](https://erdosproblemaday.com/submission/zp4hsg)). This repository separates (i) **unconditional** structural results (Theorem 1 on Sidon-minus-one difference loci and Theorem 3 giving the elementary constant ceiling $\liminf A(N)/\sqrt{N} \le 4/\sqrt{\pi}$), (ii) a **conditional** resolution of #158 for sparse-heavy-difference $B_2[2]$ families (Theorem 2 & Corollary 2.1), and (iii) exhaustive canonical optimal-set certification for $k = 1 \dots 16$.
 
 ## Main Results
 
@@ -11,8 +11,8 @@ Partial theoretical and computational results on **Erdős Problem #158** (*infin
    $$\delta_{A \cap [1, X]}(d) \le F_1(X - d) + 1 < \sqrt{X - d} + (X - d)^{1/4} + 2,$$
    and for every infinite $B_2[2]$ set and fixed $d \ge 1$, $\liminf_{N \to \infty} \delta_{A \cap [1, N]}(d)/\sqrt{N/\log N} < \infty$.
 
-2. **Theorem 2 & Corollary 2.1 (Dyadic Short-Difference Divergence & Resolution of #158 for Sparse-Heavy-Difference Families):**
-   For any infinite $B_2[g]$ set with $c = \liminf A(N)/\sqrt{N} > 0$, letting $M_T = 2^{\lfloor T/2 \rfloor}$,
+2. **Theorem 2 & Corollary 2.1 (Conditional Resolution of #158 via Dyadic Short-Difference Divergence):**
+   *(Conditional on the sparse-heavy-difference hypothesis $o(\log X_T)$ heavy short differences; distinct from the unconditional constant ceiling in Theorem 3.)* For any infinite $B_2[g]$ set with $c = \liminf A(N)/\sqrt{N} > 0$, letting $M_T = 2^{\lfloor T/2 \rfloor}$,
    $$\liminf_{T \to \infty} \frac{D_A(2^T, M_T)}{M_T \cdot T} \ge \frac{3 - 2\sqrt{2}}{4}\, c^2 \approx 0.042893\, c^2.$$
    Combined with Theorem 1, this resolves Erdős #158 unconditionally for all infinite $B_2[2]$ sets with $o(\log X_T)$ heavy short differences (including all $R$-Golomb $B_2[2]$ sets with explicit rate $\liminf A(N)\sqrt{\log_2 N}/\sqrt{N} \le 2(1 + \sqrt{2})\sqrt{R+2}$, and all finite-shift Sidon constructions such as $(2S)\cup(2S+1)$), and traps any counterexample with $c > 0$ into producing $\ge \bigl(\frac{3-2\sqrt{2}}{4\sqrt{2}}c^2 - o(1)\bigr)\log_2 X_T$ distinct heavy differences below $\sqrt{X_T}$.
 
